@@ -1,0 +1,10 @@
+	(1)	(2)	(3)	(4)	(5)	(6)	(7)	(8)	(9)
+VARIABLES	cpi_incwage_main	cpi_incwage_excl115	cpi_incwage_1941_1971	ln_cpi_income_main	ln_cpi_income_excl115	ln_cpi_income_1941_1971	employed_main	employed_excl115	employed_1941_1971
+									
+M12_exp_rate	-5,801.4895	-7,615.0993	-6,985.7134	0.0574	-0.0641	-0.0324	0.0418*	0.0716*	0.0245
+	(5,204.8958)	(8,409.8200)	(6,107.8972)	(0.1078)	(0.1842)	(0.1166)	(0.0238)	(0.0369)	(0.0265)
+									
+Observations	157,089	91,912	106,836	121,556	73,027	80,853	126,076	75,012	84,678
+R-squared	0.0743	0.0826	0.0700	0.0933	0.0945	0.0873	0.0138	0.0182	0.0116
+Robust standard errors in parentheses									
+*** p<0.01, ** p<0.05, * p<0.1									

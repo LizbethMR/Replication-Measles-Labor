@@ -1,0 +1,22 @@
+	(1)	(2)	(3)	(4)	(5)	(6)	(7)	(8)	(9)	(10)	(11)	(12)	(13)	(14)	(15)	(16)	(17)	(18)
+VARIABLES	cpi_incwage_main	cpi_incwage_reg9_byearFE	cpi_incwage_meanrev	cpi_incwage_no0_main	cpi_incwage_no0_reg9_byearFE	cpi_incwage_no0_meanrev	ln_cpi_income_main	ln_cpi_income_reg9_byearFE	ln_cpi_income_meanrev	poverty100_main	poverty100_reg9_byearFE	poverty100_meanrev	employed_main	employed_reg9_byearFE	employed_meanrev	hrs_worked_main	hrs_worked_reg9_byearFE	hrs_worked_meanrev
+																		
+M12_exp_rate	-5,801.4895	-3,592.5892	-3,567.9091	-4,803.4492	-3,389.7489	-2,276.3202	0.0574	0.0676	0.0980	-0.0113	0.0032	-0.0251	0.0418*	0.0670***	0.0277	-1.2006	-1.4122	-0.6232
+	(5,204.8958)	(5,302.2466)	(5,192.1449)	(6,523.8793)	(6,362.7298)	(6,510.2588)	(0.1078)	(0.1141)	(0.1074)	(0.0243)	(0.0258)	(0.0240)	(0.0238)	(0.0244)	(0.0237)	(1.9139)	(1.9502)	(1.9151)
+pmcpi_incwage			0.3381***															
+			(0.1194)															
+pmcpi_incwage_no0						0.3826***												
+						(0.1392)												
+pmln_cpi_income									0.4961***									
+									(0.1071)									
+pmpoverty100												0.4735***						
+												(0.1199)						
+pmemployed															0.9319***			
+															(0.1558)			
+pmhrs_worked																		0.5989***
+																		(0.1064)
+																		
+Observations	157,089	157,089	157,089	121,556	121,556	121,556	121,556	121,556	121,556	154,224	154,224	154,224	126,076	126,076	126,076	157,089	157,089	157,089
+R-squared	0.0743	0.0765	0.0743	0.0900	0.0930	0.0901	0.0933	0.0965	0.0934	0.0327	0.0351	0.0328	0.0138	0.0167	0.0140	0.0861	0.0885	0.0863
+Robust standard errors in parentheses																		
+*** p<0.01, ** p<0.05, * p<0.1																		
